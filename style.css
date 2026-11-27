@@ -106,13 +106,14 @@ button{
 }
 
 .inner-preview{
-  background-color: #e0e9f3;
+  background-color: #EAF1FA;
   height: 500px;
   width: 450px;
   border-radius: 10px;
   display: flex;
   justify-content: center;
   align-items: center;
+  margin: 10px;
 }
 
 .frame{
@@ -120,3 +121,4 @@ button{
   height: 90%;
   border:2px solid black;
 }
+
