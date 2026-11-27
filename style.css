@@ -126,3 +126,11 @@ button{
   border:2px solid black;
 }
 
+.little-nav{
+  display: flex;
+  gap:300px;
+}
+
+#button2{
+  background-color: green;
+}

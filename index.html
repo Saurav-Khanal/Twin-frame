@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Twin frame</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
     <div class="container">
@@ -17,27 +17,28 @@
         <p id="p2">Upload front and back images,get a single neat frame</p>
       </div>
       <div class="center-container">
-      <div class="Upload">
-        <h1>Upload Images</h1>
-        <h2>Front Side</h2>
-        <div class="front">
-          <input type="file" accept="image/*" />
-        </div>
-        <h2>Back Side</h2>
-        <div class="back">
+        <div class="Upload">
+          <h1>Upload Images</h1>
+          <h2>Front Side</h2>
+          <div class="front">
             <input type="file" accept="image/*" />
+          </div>
+          <h2>Back Side</h2>
+          <div class="back">
+            <input type="file" accept="image/*" />
+          </div>
+          <button>Create Frame</button>
         </div>
-        <button>Create Frame</button>
-      </div>
-      <div class="preview">
-        <h1>Preview</h1>
-        <div class="inner-preview">
-          <div class="frame">
-            
+        <div class="preview">
+          <div class="little-nav">
+            <h1>Preview</h1>
+            <button id="button2">Download</button>
+          </div>
+          <div class="inner-preview">
+            <div class="frame"></div>
           </div>
         </div>
       </div>
-    </div>
     </div>
   </body>
 </html>
