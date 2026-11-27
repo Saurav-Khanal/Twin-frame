@@ -66,4 +66,8 @@ body {
 .front{
   height: 40px;
   border:2px dashed #cbd5e1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 5px;
 }
