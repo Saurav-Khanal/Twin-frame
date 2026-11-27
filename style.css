@@ -30,6 +30,7 @@ body {
   flex-direction: column;
   align-items: center;
   gap: 5px;
+  margin: 10px;
 }
 
 #p1 {
@@ -44,3 +45,4 @@ body {
   letter-spacing: 0.1px;
   color: #64748b;
 }
+
