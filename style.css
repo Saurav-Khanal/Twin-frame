@@ -46,3 +46,7 @@ body {
   color: #64748b;
 }
 
+.center-container{
+  display: flex;
+  justify-content: space-around;
+}
