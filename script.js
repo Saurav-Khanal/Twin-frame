@@ -19,6 +19,10 @@ backImage.addEventListener("change",(e)=>{
     const selectedImageSecond=e.target.files[0];
     const temporaryUrl=URL.createObjectURL(selectedImageSecond)
     document.getElementById("back-preview").src=temporaryUrl;
+    const backPreview=document.getElementById("back-preview");
+    backPreview.onload=()=>{
+        context.drawImage(backPreview,0,500,800,500);
+    }
     console.log(selectedImageSecond);
 })
 
