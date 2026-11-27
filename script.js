@@ -3,7 +3,9 @@ const backImage=document.getElementById("back-image");
 
 frontImage.addEventListener("change",(e)=>{
 const selectedImage=e.target.files[0];
-console.log(selectedImage);
+const temporaryUrl=URL.createObjectURL(selectedImage);
+document.getElementById("front-preview").src=temporaryUrl;
+console.log(temporaryUrl);
 })
 
 backImage.addEventListener("change",(e)=>{
