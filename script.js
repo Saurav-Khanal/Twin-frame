@@ -2,6 +2,9 @@ const frontImage=document.getElementById("front-image");
 const backImage=document.getElementById("back-image");
 const canvas=document.getElementById("output-canvas");
 const context=canvas.getContext("2d");
+canvas.width=800;
+canvas.height=1000;
+
 frontImage.addEventListener("change",(e)=>{
 const selectedImage=e.target.files[0];
 const temporaryUrl=URL.createObjectURL(selectedImage);
