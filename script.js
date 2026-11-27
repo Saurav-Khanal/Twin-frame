@@ -5,3 +5,8 @@ frontImage.addEventListener("change",(e)=>{
 const selectedImage=e.target.files[0];
 console.log(selectedImage);
 })
+
+backImage.addEventListener("change",(e)=>{
+    const selectedImageSecond=e.target.files[0];
+    console.log(selectedImageSecond);
+})
