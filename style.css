@@ -125,6 +125,8 @@ button{
   height: 90%;
   overflow: hidden;
   border:2px solid black;
+  display: flex;
+  flex-direction: column;
 }
 
 .little-nav{
