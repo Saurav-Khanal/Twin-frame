@@ -70,6 +70,8 @@ body {
   justify-content: center;
   align-items: center;
   padding: 5px;
+    background-color: #EAF1FA;
+
 }
 
 .back{
@@ -79,6 +81,8 @@ body {
   justify-content: center;
   align-items: center;
   padding: 5px;
+    background-color: #EAF1FA;
+
 }
 
 button{
