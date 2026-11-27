@@ -94,6 +94,7 @@ button{
 
 .preview{
   height: 400px;
+  background-color: white;
   width: 500px;
   box-shadow: 0px 12px 35px rgba(59,130,246,0.12);
   border-radius: 10px;
@@ -105,8 +106,17 @@ button{
 }
 
 .inner-preview{
-  background-color: #3a4b60;
+  background-color: #e0e9f3;
   height: 500px;
   width: 450px;
   border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.frame{
+  width: 50%;
+  height: 90%;
+  border:2px solid black;
 }
