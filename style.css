@@ -10,3 +10,9 @@ body{
     background-repeat: no-repeat;
     min-height: 100vh;
 }
+
+.nav{
+    height: 100px;
+    box-shadow: 0 8px 30px rgba(30,64,175,0.10);
+    background-color: white;
+}
