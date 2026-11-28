@@ -1,6 +1,7 @@
 ### Twin frame
 it is a site which helps you to make you two images into one frame for important tasks such as making two side image of citizenship into one frame.
 here's an AWESOME gif of my project!
+
 ![Twin frame demo](./testing.gif);
 
 ## HOW THIS WAS MADE
@@ -31,7 +32,7 @@ git https://github.com/Saurav-Khanal/Twin-frame
 3. Open `index.html` in your browser
 
 ## Screenshots
-![Homepage](./readme.md);
+![Homepage](./image.png);
 
 ## AI DISCLOSURE
 i used ai only to understand about canvas in javascript and after understanding it better i write myself and only help for little debugging related canvas.
